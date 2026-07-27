@@ -1,0 +1,271 @@
+{% extends "base.html" %}
+
+{% block title %}
+Dashboard
+{% endblock %}
+
+
+{% block content %}
+
+<div class="dashboard-page">
+
+
+    <!-- Welcome -->
+
+    <div class="dashboard-header">
+
+        <div>
+
+            <p class="welcome-text">
+                Welcome back 👋
+            </p>
+
+            <h1>
+                {{ username }}
+            </h1>
+
+            <p>
+                Here's your security overview.
+            </p>
+
+        </div>
+
+
+        <div class="profile-avatar">
+
+            {{ username[0].upper() }}
+
+        </div>
+
+    </div>
+
+
+    <!-- Stats -->
+
+    <div class="stats-grid">
+
+
+        <div class="stat-card">
+
+            <div class="stat-icon">
+                🛡️
+            </div>
+
+            <div>
+
+                <h3>
+                    Protected
+                </h3>
+
+                <p>
+                    Account Status
+                </p>
+
+            </div>
+
+        </div>
+
+
+        <div class="stat-card">
+
+            <div class="stat-icon">
+                🔐
+            </div>
+
+            <div>
+
+                <h3>
+                    Bcrypt
+                </h3>
+
+                <p>
+                    Password Security
+                </p>
+
+            </div>
+
+        </div>
+
+
+        <div class="stat-card">
+
+            <div class="stat-icon">
+                ✓
+            </div>
+
+            <div>
+
+                <h3>
+                    Active
+                </h3>
+
+                <p>
+                    Session Status
+                </p>
+
+            </div>
+
+        </div>
+
+
+    </div>
+
+
+    <!-- Account -->
+
+    <div class="dashboard-card">
+
+        <div class="card-header">
+
+            <h2>
+                Account Information
+            </h2>
+
+            <span class="verified">
+                ✓ Verified
+            </span>
+
+        </div>
+
+
+        <div class="account-row">
+
+            <span>
+                👤 Username
+            </span>
+
+            <strong>
+                {{ username }}
+            </strong>
+
+        </div>
+
+
+        <div class="account-row">
+
+            <span>
+                ✉️ Email
+            </span>
+
+            <strong>
+                {{ email }}
+            </strong>
+
+        </div>
+
+
+        <div class="account-row">
+
+            <span>
+                🔒 Password
+            </span>
+
+            <strong>
+                Protected
+            </strong>
+
+        </div>
+
+
+        <div class="account-row">
+
+            <span>
+                🛡️ Security
+            </span>
+
+            <strong class="secure-text">
+                Secure
+            </strong>
+
+        </div>
+
+    </div>
+
+
+    <!-- Security Center -->
+
+    <div class="dashboard-card">
+
+        <div class="card-header">
+
+            <h2>
+                Security Center
+            </h2>
+
+        </div>
+
+
+        <div class="security-item">
+
+            <div>
+
+                <span class="security-check">
+                    ✓
+                </span>
+
+                Password Hashing
+
+            </div>
+
+            <span class="enabled">
+                Enabled
+            </span>
+
+        </div>
+
+
+        <div class="security-item">
+
+            <div>
+
+                <span class="security-check">
+                    ✓
+                </span>
+
+                Secure Session
+
+            </div>
+
+            <span class="enabled">
+                Active
+            </span>
+
+        </div>
+
+
+        <div class="security-item">
+
+            <div>
+
+                <span class="security-check">
+                    ✓
+                </span>
+
+                Input Validation
+
+            </div>
+
+            <span class="enabled">
+                Enabled
+            </span>
+
+        </div>
+
+
+    </div>
+
+
+    <div class="dashboard-actions">
+
+        <a href="{{ url_for('logout') }}"
+           class="logout-button">
+
+            Logout Securely
+
+        </a>
+
+    </div>
+
+</div>
+
+{% endblock %}

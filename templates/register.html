@@ -1,0 +1,76 @@
+{% extends "base.html" %}
+
+{% block title %}
+Register - Secure Login System
+{% endblock %}
+
+{% block content %}
+
+<div class="form-container">
+
+    <h2>Create Account</h2>
+
+    <form method="POST">
+
+        <label>Username</label>
+
+        <input
+            type="text"
+            name="username"
+            placeholder="Enter username"
+            required
+        >
+
+
+        <label>Email</label>
+
+        <input
+            type="email"
+            name="email"
+            placeholder="Enter email"
+            required
+        >
+
+
+        <label>Password</label>
+
+        <input
+            type="password"
+            name="password"
+            placeholder="Enter password"
+            required
+        >
+
+        <small>
+            Minimum 8 characters, one uppercase,
+            one lowercase and one number.
+        </small>
+
+
+        <label>Confirm Password</label>
+
+        <input
+            type="password"
+            name="confirm_password"
+            placeholder="Confirm password"
+            required
+        >
+
+
+        <button type="submit">
+            Register
+        </button>
+
+    </form>
+
+    <p>
+        Already have an account?
+
+        <a href="{{ url_for('login') }}">
+            Login here
+        </a>
+    </p>
+
+</div>
+
+{% endblock %}
